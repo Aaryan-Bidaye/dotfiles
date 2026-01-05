@@ -41,3 +41,6 @@ Thumbs.db
 
 # GitHub CLI auth
 gh/hosts.yml
+
+# GitHub CLI auth (never commit)
+gh/hosts.yml
