@@ -1,0 +1,40 @@
+# --- Node / NVM ---
+nvm/
+.nvm/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Chromium / browsers ---
+chromium/
+.config/chromium/
+.cache/chromium/
+component_crx_cache/
+
+# --- Caches ---
+.cache/
+.local/share/nvim/site/pack/
+.local/state/
+.local/share/
+.tmp/
+tmp/
+
+# --- Neovim runtime junk ---
+nvim/.git/
+nvim/lazy-lock.json
+nvim/plugin/
+nvim/.lazy/
+
+# --- Binaries ---
+bin/
+*.exe
+*.bin
+*.AppImage
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~

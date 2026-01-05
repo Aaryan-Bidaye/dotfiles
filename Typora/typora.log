@@ -1,0 +1,380 @@
+INFO 12/12/2025, 5:47:23 PM  32  launch with argv [/usr/share/typora/Typora, --enable-wayland-ime]
+INFO 12/12/2025, 5:47:23 PM  96  ------------------start------------------
+DEBUG 12/12/2025, 5:47:23 PM  108  before setting 
+DEBUG 12/12/2025, 5:47:23 PM  119  prepDatabase /home/aaryanbidaye/.config/Typora/profile.data
+DEBUG 12/12/2025, 5:47:23 PM  121  prepDatabase /home/aaryanbidaye/.config/Typora/history.data
+INFO 12/12/2025, 5:47:23 PM  123  OS is linux 6.17.9-1-1-ARCH
+INFO 12/12/2025, 5:47:23 PM  123  launchFromDiffVersion, pre version is undefined
+INFO 12/12/2025, 5:47:23 PM  123  start LM in devVersion=false
+INFO 12/12/2025, 5:47:23 PM  128  overwriteThemeFolder
+DEBUG 12/12/2025, 5:47:23 PM  130  after setting 
+INFO 12/12/2025, 5:47:23 PM  130  typora version: 1.12.4
+DEBUG 12/12/2025, 5:47:23 PM  155  app.openFile
+INFO 12/12/2025, 5:47:23 PM  156  [watch L]
+DEBUG 12/12/2025, 5:47:23 PM  156  prepDatabase /home/aaryanbidaye/.config/Typora/LwOHtGuOZS
+INFO 12/12/2025, 5:47:23 PM  157  no info
+INFO 12/12/2025, 5:47:23 PM  157  ls put SLicense
+DEBUG 12/12/2025, 5:47:23 PM  157  onUnfillLicense
+DEBUG 12/12/2025, 5:47:23 PM  157  trailRemains is 15
+INFO 12/12/2025, 5:47:23 PM  157  [L] installDate is 12/12/2025, trail remains: 15 days
+DEBUG 12/12/2025, 5:47:23 PM  158  onUnfillLicense
+INFO 12/12/2025, 5:47:23 PM  158  [watch L] hasL: false
+ERROR 12/12/2025, 5:47:23 PM  160  [Error: ENOENT: no such file or directory, lstat '/usr/share/typora/resources/node_modules/spellchecker/vendor/hunspell_dictionaries'] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'lstat',
+  path: '/usr/share/typora/resources/node_modules/spellchecker/vendor/hunspell_dictionaries'
+}
+DEBUG 12/12/2025, 5:47:23 PM  189  added recovery 1 null  (0)
+DEBUG 12/12/2025, 5:47:23 PM  198  putAccelerator File -> &File
+DEBUG 12/12/2025, 5:47:23 PM  198  putAccelerator Edit -> &Edit
+DEBUG 12/12/2025, 5:47:23 PM  198  putAccelerator Paragraph -> &Paragraph
+DEBUG 12/12/2025, 5:47:23 PM  198  putAccelerator Format -> F&ormat
+DEBUG 12/12/2025, 5:47:23 PM  198  putAccelerator View -> &View
+DEBUG 12/12/2025, 5:47:23 PM  198  putAccelerator Themes -> &Themes
+DEBUG 12/12/2025, 5:47:23 PM  198  putAccelerator Help -> &Help
+INFO 12/12/2025, 5:47:23 PM  229  synced recovery
+INFO 12/12/2025, 5:47:23 PM  261  [focus] 1
+DEBUG 12/12/2025, 5:47:23 PM  785  onUnfillLicense
+INFO 12/12/2025, 5:47:23 PM  792  handle document.loadData
+DEBUG 12/12/2025, 5:47:23 PM  792  document.loadData 0
+ERROR 12/12/2025, 5:47:23 PM  798  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 12/12/2025, 5:47:23 PM  805  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 12/12/2025, 5:47:23 PM  846  [RenderProcess 1][Log] [UndoManager] reset commandStack
+INFO 12/12/2025, 5:47:23 PM  846  [RenderProcess 1][Log] reset NodeMap
+DEBUG 12/12/2025, 5:47:23 PM  860  added recovery 1   (0)
+INFO 12/12/2025, 5:47:23 PM  863  synced recovery
+INFO 12/12/2025, 5:47:23 PM  945  [RenderProcess 1][Log] onBecomeActive
+INFO 12/12/2025, 5:47:23 PM  945  [RenderProcess 1][Log] File.activeWindow = true
+DEBUG 12/12/2025, 5:47:27 PM  4037  added recovery 1  testing (7)
+INFO 12/12/2025, 5:47:27 PM  4039  synced recovery
+DEBUG 12/12/2025, 5:47:31 PM  8479  added recovery 1   (0)
+INFO 12/12/2025, 5:47:31 PM  8482  synced recovery
+INFO 12/12/2025, 5:47:36 PM  13416  synced recovery
+INFO 12/12/2025, 5:47:36 PM  13416  ----------------before-quit-----------------
+INFO 12/12/2025, 5:47:36 PM  13416  ------------------will-quit------------------
+INFO 12/12/2025, 5:47:36 PM  13418  -----------------quit------------------
+INFO 12/12/2025, 5:47:36 PM  13418  closeLogging
+INFO 12/12/2025, 5:59:04 PM  32  launch with argv [/usr/share/typora/Typora, --enable-wayland-ime]
+INFO 12/12/2025, 5:59:04 PM  111  ------------------start------------------
+DEBUG 12/12/2025, 5:59:04 PM  121  before setting 
+DEBUG 12/12/2025, 5:59:04 PM  131  prepDatabase /home/aaryanbidaye/.config/Typora/profile.data
+DEBUG 12/12/2025, 5:59:04 PM  134  prepDatabase /home/aaryanbidaye/.config/Typora/history.data
+INFO 12/12/2025, 5:59:04 PM  135  OS is linux 6.17.9-1-1-ARCH
+INFO 12/12/2025, 5:59:04 PM  135  start LM in devVersion=false
+DEBUG 12/12/2025, 5:59:04 PM  140  after setting 
+INFO 12/12/2025, 5:59:04 PM  140  typora version: 1.12.4
+INFO 12/12/2025, 5:59:04 PM  167  [watch L]
+DEBUG 12/12/2025, 5:59:04 PM  167  prepDatabase /home/aaryanbidaye/.config/Typora/LwOHtGuOZS
+INFO 12/12/2025, 5:59:04 PM  169  no info
+INFO 12/12/2025, 5:59:04 PM  169  ls put SLicense
+DEBUG 12/12/2025, 5:59:04 PM  169  onUnfillLicense
+DEBUG 12/12/2025, 5:59:04 PM  169  trailRemains is 15
+INFO 12/12/2025, 5:59:04 PM  170  [L] installDate is 12/12/2025, trail remains: 15 days
+DEBUG 12/12/2025, 5:59:04 PM  170  onUnfillLicense
+INFO 12/12/2025, 5:59:04 PM  191  [watch L] hasL: false
+user-dict.json not found
+DEBUG 12/12/2025, 5:59:04 PM  225  app.openFile
+DEBUG 12/12/2025, 5:59:04 PM  225  putAccelerator File -> &File
+DEBUG 12/12/2025, 5:59:04 PM  225  putAccelerator Edit -> &Edit
+DEBUG 12/12/2025, 5:59:04 PM  226  putAccelerator Paragraph -> &Paragraph
+DEBUG 12/12/2025, 5:59:04 PM  226  putAccelerator Format -> F&ormat
+DEBUG 12/12/2025, 5:59:04 PM  226  putAccelerator View -> &View
+DEBUG 12/12/2025, 5:59:04 PM  226  putAccelerator Themes -> &Themes
+DEBUG 12/12/2025, 5:59:04 PM  226  putAccelerator Help -> &Help
+DEBUG 12/12/2025, 5:59:04 PM  245  added recovery 2 null  (0)
+INFO 12/12/2025, 5:59:04 PM  254  synced recovery
+INFO 12/12/2025, 5:59:04 PM  283  [focus] 2
+INFO 12/12/2025, 5:59:04 PM  371  [blur] 2
+INFO 12/12/2025, 5:59:04 PM  371  [win] blur
+INFO 12/12/2025, 5:59:04 PM  371  [focus] 1
+DEBUG 12/12/2025, 5:59:04 PM  603  onUnfillLicense
+INFO 12/12/2025, 5:59:04 PM  609  handle document.loadData
+DEBUG 12/12/2025, 5:59:04 PM  609  document.loadData 0
+ERROR 12/12/2025, 5:59:04 PM  614  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 12/12/2025, 5:59:04 PM  622  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 12/12/2025, 5:59:04 PM  636  [RenderProcess 2][Log] [UndoManager] reset commandStack
+INFO 12/12/2025, 5:59:04 PM  636  [RenderProcess 2][Log] reset NodeMap
+DEBUG 12/12/2025, 5:59:04 PM  644  added recovery 2   (0)
+INFO 12/12/2025, 5:59:04 PM  658  synced recovery
+INFO 12/12/2025, 5:59:04 PM  716  [blur] 1
+INFO 12/12/2025, 5:59:04 PM  716  [focus] 2
+INFO 12/12/2025, 5:59:04 PM  717  [RenderProcess 2][Log] onBecomeActive
+INFO 12/12/2025, 5:59:04 PM  717  [RenderProcess 2][Log] File.activeWindow = true
+INFO 12/12/2025, 5:59:06 PM  2165  [blur] 2
+INFO 12/12/2025, 5:59:06 PM  2165  [win] blur
+INFO 12/12/2025, 5:59:06 PM  2165  [focus] 1
+INFO 12/12/2025, 5:59:07 PM  3612  [focus] 2
+INFO 12/12/2025, 5:59:08 PM  3937  [blur] 2
+INFO 12/12/2025, 5:59:08 PM  3937  [win] blur
+INFO 12/12/2025, 5:59:08 PM  4023  [focus] 2
+INFO 12/12/2025, 5:59:09 PM  5071  synced recovery
+INFO 12/12/2025, 5:59:09 PM  5071  ----------------before-quit-----------------
+INFO 12/12/2025, 5:59:09 PM  5071  ------------------will-quit------------------
+INFO 12/12/2025, 5:59:09 PM  5075  -----------------quit------------------
+INFO 12/12/2025, 5:59:09 PM  5075  closeLogging
+INFO 12/20/2025, 2:45:37 AM  33  launch with argv [/usr/share/typora/Typora, --enable-wayland-ime]
+INFO 12/20/2025, 2:45:37 AM  91  ------------------start------------------
+DEBUG 12/20/2025, 2:45:37 AM  102  before setting 
+DEBUG 12/20/2025, 2:45:37 AM  113  prepDatabase /home/aaryanbidaye/.config/Typora/profile.data
+DEBUG 12/20/2025, 2:45:37 AM  115  prepDatabase /home/aaryanbidaye/.config/Typora/history.data
+INFO 12/20/2025, 2:45:37 AM  117  OS is linux 6.17.12-1-1-ARCH
+INFO 12/20/2025, 2:45:37 AM  117  start LM in devVersion=false
+DEBUG 12/20/2025, 2:45:37 AM  121  after setting 
+INFO 12/20/2025, 2:45:37 AM  121  typora version: 1.12.4
+INFO 12/20/2025, 2:45:37 AM  148  [watch L]
+DEBUG 12/20/2025, 2:45:37 AM  148  prepDatabase /home/aaryanbidaye/.config/Typora/LwOHtGuOZS
+INFO 12/20/2025, 2:45:37 AM  150  no info
+INFO 12/20/2025, 2:45:37 AM  150  ls put SLicense
+DEBUG 12/20/2025, 2:45:37 AM  150  onUnfillLicense
+DEBUG 12/20/2025, 2:45:37 AM  150  trailRemains is 8
+INFO 12/20/2025, 2:45:37 AM  151  [L] installDate is 12/12/2025, trail remains: 8 days
+DEBUG 12/20/2025, 2:45:37 AM  151  onUnfillLicense
+INFO 12/20/2025, 2:45:37 AM  151  [watch L] hasL: false
+user-dict.json not found
+DEBUG 12/20/2025, 2:45:37 AM  158  app.openFile
+DEBUG 12/20/2025, 2:45:37 AM  158  putAccelerator File -> &File
+DEBUG 12/20/2025, 2:45:37 AM  158  putAccelerator Edit -> &Edit
+DEBUG 12/20/2025, 2:45:37 AM  158  putAccelerator Paragraph -> &Paragraph
+DEBUG 12/20/2025, 2:45:37 AM  159  putAccelerator Format -> F&ormat
+DEBUG 12/20/2025, 2:45:37 AM  159  putAccelerator View -> &View
+DEBUG 12/20/2025, 2:45:37 AM  159  putAccelerator Themes -> &Themes
+DEBUG 12/20/2025, 2:45:37 AM  159  putAccelerator Help -> &Help
+DEBUG 12/20/2025, 2:45:37 AM  197  added recovery 1 null  (0)
+INFO 12/20/2025, 2:45:37 AM  227  synced recovery
+INFO 12/20/2025, 2:45:37 AM  261  [focus] 1
+INFO 12/20/2025, 2:45:37 AM  338  [blur] 1
+INFO 12/20/2025, 2:45:37 AM  338  [win] blur
+INFO 12/20/2025, 2:45:37 AM  338  [focus] 2
+DEBUG 12/20/2025, 2:45:38 AM  620  onUnfillLicense
+INFO 12/20/2025, 2:45:38 AM  627  handle document.loadData
+DEBUG 12/20/2025, 2:45:38 AM  627  document.loadData 0
+ERROR 12/20/2025, 2:45:38 AM  636  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 12/20/2025, 2:45:38 AM  645  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 12/20/2025, 2:45:38 AM  698  [RenderProcess 1][Log] [UndoManager] reset commandStack
+INFO 12/20/2025, 2:45:38 AM  698  [RenderProcess 1][Log] reset NodeMap
+DEBUG 12/20/2025, 2:45:38 AM  707  added recovery 1   (0)
+INFO 12/20/2025, 2:45:38 AM  709  synced recovery
+INFO 12/20/2025, 2:45:38 AM  795  [blur] 2
+INFO 12/20/2025, 2:45:38 AM  795  [focus] 1
+INFO 12/20/2025, 2:45:38 AM  816  [RenderProcess 1][Log] onBecomeActive
+INFO 12/20/2025, 2:45:38 AM  816  [RenderProcess 1][Log] File.activeWindow = true
+INFO 12/20/2025, 2:45:39 AM  2301  [blur] 1
+INFO 12/20/2025, 2:45:39 AM  2302  [win] blur
+INFO 12/20/2025, 2:45:39 AM  2302  [focus] 2
+INFO 12/20/2025, 2:45:41 AM  3696  [focus] 1
+INFO 12/20/2025, 2:45:41 AM  4085  [blur] 1
+INFO 12/20/2025, 2:45:41 AM  4085  [win] blur
+INFO 12/20/2025, 2:45:41 AM  4223  [focus] 1
+DEBUG 12/20/2025, 2:45:44 AM  6365  added recovery 1  testing t (9)
+INFO 12/20/2025, 2:45:44 AM  6366  synced recovery
+DEBUG 12/20/2025, 2:45:47 AM  9494  added recovery 1  testing this is how i write b (29)
+INFO 12/20/2025, 2:45:47 AM  9495  synced recovery
+DEBUG 12/20/2025, 2:45:48 AM  10745  added recovery 1  testing this is how i write some b (34)
+INFO 12/20/2025, 2:45:48 AM  10747  synced recovery
+DEBUG 12/20/2025, 2:45:52 AM  14681  added recovery 1  "testing this is... and idk what i" (56)
+INFO 12/20/2025, 2:45:52 AM  14684  synced recovery
+DEBUG 12/20/2025, 2:45:54 AM  17030  added recovery 1  "testing this is... idk what im do" (60)
+INFO 12/20/2025, 2:45:54 AM  17033  synced recovery
+DEBUG 12/20/2025, 2:45:57 AM  19751  added recovery 1  "testing this is...k what im doing" (63)
+INFO 12/20/2025, 2:45:57 AM  19753  synced recovery
+INFO 12/20/2025, 2:46:03 AM  25556  synced recovery
+INFO 12/20/2025, 2:46:03 AM  25556  ----------------before-quit-----------------
+INFO 12/20/2025, 2:46:03 AM  25556  ------------------will-quit------------------
+INFO 12/20/2025, 2:46:03 AM  25558  -----------------quit------------------
+INFO 12/20/2025, 2:46:03 AM  25558  closeLogging
+INFO 12/20/2025, 7:55:31 AM  36  launch with argv [/usr/share/typora/Typora, --enable-wayland-ime]
+INFO 12/20/2025, 7:55:31 AM  134  ------------------start------------------
+DEBUG 12/20/2025, 7:55:31 AM  146  before setting 
+DEBUG 12/20/2025, 7:55:31 AM  157  prepDatabase /home/aaryanbidaye/.config/Typora/profile.data
+DEBUG 12/20/2025, 7:55:31 AM  160  prepDatabase /home/aaryanbidaye/.config/Typora/history.data
+INFO 12/20/2025, 7:55:31 AM  162  OS is linux 6.17.12-1-1-ARCH
+INFO 12/20/2025, 7:55:31 AM  162  start LM in devVersion=false
+DEBUG 12/20/2025, 7:55:31 AM  169  after setting 
+INFO 12/20/2025, 7:55:31 AM  169  typora version: 1.12.4
+INFO 12/20/2025, 7:55:31 AM  198  [watch L]
+DEBUG 12/20/2025, 7:55:31 AM  198  prepDatabase /home/aaryanbidaye/.config/Typora/LwOHtGuOZS
+INFO 12/20/2025, 7:55:31 AM  199  no info
+INFO 12/20/2025, 7:55:31 AM  199  ls put SLicense
+DEBUG 12/20/2025, 7:55:31 AM  200  onUnfillLicense
+DEBUG 12/20/2025, 7:55:31 AM  200  trailRemains is 8
+INFO 12/20/2025, 7:55:31 AM  200  [L] installDate is 12/12/2025, trail remains: 8 days
+DEBUG 12/20/2025, 7:55:31 AM  200  onUnfillLicense
+INFO 12/20/2025, 7:55:31 AM  200  [watch L] hasL: false
+user-dict.json not found
+DEBUG 12/20/2025, 7:55:31 AM  207  putAccelerator File -> &File
+DEBUG 12/20/2025, 7:55:31 AM  208  putAccelerator Edit -> &Edit
+DEBUG 12/20/2025, 7:55:31 AM  208  putAccelerator Paragraph -> &Paragraph
+DEBUG 12/20/2025, 7:55:31 AM  208  putAccelerator Format -> F&ormat
+DEBUG 12/20/2025, 7:55:31 AM  208  putAccelerator View -> &View
+DEBUG 12/20/2025, 7:55:31 AM  208  putAccelerator Themes -> &Themes
+DEBUG 12/20/2025, 7:55:31 AM  208  putAccelerator Help -> &Help
+DEBUG 12/20/2025, 7:55:32 AM  212  app.openFile
+DEBUG 12/20/2025, 7:55:32 AM  250  added recovery 1 null  (0)
+INFO 12/20/2025, 7:55:32 AM  283  synced recovery
+INFO 12/20/2025, 7:55:32 AM  337  [focus] 1
+DEBUG 12/20/2025, 7:55:32 AM  847  onUnfillLicense
+INFO 12/20/2025, 7:55:32 AM  853  handle document.loadData
+DEBUG 12/20/2025, 7:55:32 AM  853  document.loadData 0
+ERROR 12/20/2025, 7:55:32 AM  864  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 12/20/2025, 7:55:32 AM  881  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 12/20/2025, 7:55:32 AM  898  [RenderProcess 1][Log] [UndoManager] reset commandStack
+INFO 12/20/2025, 7:55:32 AM  898  [RenderProcess 1][Log] reset NodeMap
+DEBUG 12/20/2025, 7:55:32 AM  918  added recovery 1   (0)
+INFO 12/20/2025, 7:55:32 AM  921  synced recovery
+INFO 12/20/2025, 7:55:32 AM  1020  [RenderProcess 1][Log] onBecomeActive
+INFO 12/20/2025, 7:55:32 AM  1021  [RenderProcess 1][Log] File.activeWindow = true
+DEBUG 12/20/2025, 7:55:34 AM  3202  added recovery 1  what is  (8)
+INFO 12/20/2025, 7:55:34 AM  3205  synced recovery
+DEBUG 12/20/2025, 7:55:38 AM  6605  added recovery 1  what is typora vs  (18)
+INFO 12/20/2025, 7:55:38 AM  6606  synced recovery
+INFO 12/20/2025, 7:55:39 AM  7722  [blur] 1
+INFO 12/20/2025, 7:55:39 AM  7722  [win] blur
+INFO 12/20/2025, 7:55:47 AM  15341  [focus] 1
+INFO 12/20/2025, 7:55:48 AM  16234  [blur] 1
+INFO 12/20/2025, 7:55:48 AM  16239  [win] blur
+INFO 12/20/2025, 8:02:49 AM  437743  [focus] 1
+INFO 12/20/2025, 8:02:53 AM  441899  synced recovery
+INFO 12/20/2025, 8:02:53 AM  441899  ----------------before-quit-----------------
+INFO 12/20/2025, 8:02:53 AM  441899  ------------------will-quit------------------
+INFO 12/20/2025, 8:02:53 AM  441902  -----------------quit------------------
+INFO 12/20/2025, 8:02:53 AM  441902  closeLogging
+INFO 12/27/2025, 11:11:16 AM  31  launch with argv [/usr/share/typora/Typora, --enable-wayland-ime]
+INFO 12/27/2025, 11:11:16 AM  116  ------------------start------------------
+DEBUG 12/27/2025, 11:11:16 AM  127  before setting 
+DEBUG 12/27/2025, 11:11:16 AM  137  prepDatabase /home/aaryanbidaye/.config/Typora/profile.data
+DEBUG 12/27/2025, 11:11:16 AM  139  prepDatabase /home/aaryanbidaye/.config/Typora/history.data
+INFO 12/27/2025, 11:11:16 AM  141  OS is linux 6.17.12-1-1-ARCH
+INFO 12/27/2025, 11:11:16 AM  141  start LM in devVersion=false
+DEBUG 12/27/2025, 11:11:16 AM  146  after setting 
+INFO 12/27/2025, 11:11:16 AM  146  typora version: 1.12.4
+INFO 12/27/2025, 11:11:16 AM  172  [watch L]
+DEBUG 12/27/2025, 11:11:16 AM  172  prepDatabase /home/aaryanbidaye/.config/Typora/LwOHtGuOZS
+INFO 12/27/2025, 11:11:16 AM  173  no info
+INFO 12/27/2025, 11:11:16 AM  173  ls put SLicense
+DEBUG 12/27/2025, 11:11:16 AM  174  onUnfillLicense
+DEBUG 12/27/2025, 11:11:16 AM  174  trailRemains is 1
+INFO 12/27/2025, 11:11:16 AM  174  [L] installDate is 12/12/2025, trail remains: 1 days
+DEBUG 12/27/2025, 11:11:16 AM  174  onUnfillLicense
+INFO 12/27/2025, 11:11:16 AM  174  [watch L] hasL: false
+user-dict.json not found
+DEBUG 12/27/2025, 11:11:16 AM  180  app.openFile
+DEBUG 12/27/2025, 11:11:16 AM  181  putAccelerator File -> &File
+DEBUG 12/27/2025, 11:11:16 AM  181  putAccelerator Edit -> &Edit
+DEBUG 12/27/2025, 11:11:16 AM  181  putAccelerator Paragraph -> &Paragraph
+DEBUG 12/27/2025, 11:11:16 AM  181  putAccelerator Format -> F&ormat
+DEBUG 12/27/2025, 11:11:16 AM  181  putAccelerator View -> &View
+DEBUG 12/27/2025, 11:11:16 AM  181  putAccelerator Themes -> &Themes
+DEBUG 12/27/2025, 11:11:16 AM  181  putAccelerator Help -> &Help
+DEBUG 12/27/2025, 11:11:16 AM  217  added recovery 1 null  (0)
+INFO 12/27/2025, 11:11:16 AM  246  synced recovery
+INFO 12/27/2025, 11:11:16 AM  330  [focus] 1
+DEBUG 12/27/2025, 11:11:16 AM  688  onUnfillLicense
+INFO 12/27/2025, 11:11:16 AM  693  handle document.loadData
+DEBUG 12/27/2025, 11:11:16 AM  693  document.loadData 0
+ERROR 12/27/2025, 11:11:16 AM  699  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 12/27/2025, 11:11:16 AM  704  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 12/27/2025, 11:11:16 AM  723  [RenderProcess 1][Log] [UndoManager] reset commandStack
+INFO 12/27/2025, 11:11:16 AM  723  [RenderProcess 1][Log] reset NodeMap
+DEBUG 12/27/2025, 11:11:16 AM  730  added recovery 1   (0)
+INFO 12/27/2025, 11:11:16 AM  734  synced recovery
+INFO 12/27/2025, 11:11:16 AM  819  [RenderProcess 1][Log] onBecomeActive
+INFO 12/27/2025, 11:11:16 AM  819  [RenderProcess 1][Log] File.activeWindow = true
+DEBUG 12/27/2025, 11:11:21 AM  5652  added recovery 1  "Nice timing — s...d I’ll go deep." (3340)
+INFO 12/27/2025, 11:11:21 AM  5653  synced recovery
+INFO 12/27/2025, 11:11:25 AM  9641  [blur] 1
+INFO 12/27/2025, 11:11:25 AM  9641  [win] blur
+INFO 12/27/2025, 11:11:29 AM  13350  [focus] 1
+INFO 12/27/2025, 11:11:31 AM  15054  [blur] 1
+INFO 12/27/2025, 11:11:31 AM  15055  [win] blur
+INFO 12/27/2025, 11:14:27 AM  191945  [focus] 1
+INFO 12/27/2025, 11:14:33 AM  197173  [downloadDict] downloading https://dict.typora.io/en-US/index.dic
+INFO 12/27/2025, 11:14:33 AM  197174  [downloadDict] downloading https://dict.typora.io/en-US/index.aff
+INFO 12/27/2025, 11:14:39 AM  203861  [blur] 1
+INFO 12/27/2025, 11:14:39 AM  203861  [win] blur
+INFO 12/27/2025, 11:14:56 AM  220970  [focus] 1
+INFO 12/27/2025, 11:14:57 AM  221714  [blur] 1
+INFO 12/27/2025, 11:14:57 AM  221714  [win] blur
+INFO 12/27/2025, 11:15:29 AM  253933  [focus] 1
+INFO 12/27/2025, 11:18:02 AM  406384  [blur] 1
+INFO 12/27/2025, 11:18:02 AM  406384  [win] blur
+INFO 12/27/2025, 11:18:14 AM  418274  addRecentDocument
+INFO 12/27/2025, 11:18:14 AM  418321  synced recovery
+INFO 12/27/2025, 11:18:14 AM  418321  ----------------before-quit-----------------
+INFO 12/27/2025, 11:18:14 AM  418321  ------------------will-quit------------------
+INFO 12/27/2025, 11:18:14 AM  418323  -----------------quit------------------
+INFO 12/27/2025, 11:18:14 AM  418323  closeLogging
+INFO 12/27/2025, 1:55:07 PM  31  launch with argv [/usr/share/typora/Typora, --enable-wayland-ime]
+INFO 12/27/2025, 1:55:07 PM  111  ------------------start------------------
+DEBUG 12/27/2025, 1:55:07 PM  122  before setting 
+DEBUG 12/27/2025, 1:55:07 PM  133  prepDatabase /home/aaryanbidaye/.config/Typora/profile.data
+DEBUG 12/27/2025, 1:55:07 PM  136  prepDatabase /home/aaryanbidaye/.config/Typora/history.data
+INFO 12/27/2025, 1:55:07 PM  137  OS is linux 6.17.12-1-1-ARCH
+INFO 12/27/2025, 1:55:07 PM  137  start LM in devVersion=false
+DEBUG 12/27/2025, 1:55:07 PM  142  after setting 
+INFO 12/27/2025, 1:55:07 PM  142  typora version: 1.12.4
+INFO 12/27/2025, 1:55:07 PM  170  [watch L]
+DEBUG 12/27/2025, 1:55:07 PM  170  prepDatabase /home/aaryanbidaye/.config/Typora/LwOHtGuOZS
+INFO 12/27/2025, 1:55:07 PM  172  no info
+INFO 12/27/2025, 1:55:07 PM  172  ls put SLicense
+DEBUG 12/27/2025, 1:55:07 PM  172  onUnfillLicense
+DEBUG 12/27/2025, 1:55:07 PM  172  trailRemains is 1
+INFO 12/27/2025, 1:55:07 PM  172  [L] installDate is 12/12/2025, trail remains: 1 days
+DEBUG 12/27/2025, 1:55:07 PM  172  onUnfillLicense
+INFO 12/27/2025, 1:55:07 PM  172  [watch L] hasL: false
+user-dict.json not found
+DEBUG 12/27/2025, 1:55:07 PM  179  app.openFile
+DEBUG 12/27/2025, 1:55:07 PM  179  putAccelerator File -> &File
+DEBUG 12/27/2025, 1:55:07 PM  179  putAccelerator Edit -> &Edit
+DEBUG 12/27/2025, 1:55:07 PM  179  putAccelerator Paragraph -> &Paragraph
+DEBUG 12/27/2025, 1:55:07 PM  180  putAccelerator Format -> F&ormat
+DEBUG 12/27/2025, 1:55:07 PM  180  putAccelerator View -> &View
+DEBUG 12/27/2025, 1:55:07 PM  180  putAccelerator Themes -> &Themes
+DEBUG 12/27/2025, 1:55:07 PM  180  putAccelerator Help -> &Help
+DEBUG 12/27/2025, 1:55:07 PM  218  added recovery 1 null  (0)
+INFO 12/27/2025, 1:55:07 PM  248  synced recovery
+INFO 12/27/2025, 1:55:07 PM  349  [focus] 1
+DEBUG 12/27/2025, 1:55:08 PM  742  onUnfillLicense
+INFO 12/27/2025, 1:55:08 PM  758  handle document.loadData
+DEBUG 12/27/2025, 1:55:08 PM  758  document.loadData 0
+ERROR 12/27/2025, 1:55:08 PM  760  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 12/27/2025, 1:55:08 PM  763  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 12/27/2025, 1:55:08 PM  879  [RenderProcess 1][Log] [UndoManager] reset commandStack
+INFO 12/27/2025, 1:55:08 PM  880  [RenderProcess 1][Log] reset NodeMap
+DEBUG 12/27/2025, 1:55:08 PM  894  added recovery 1   (0)
+INFO 12/27/2025, 1:55:08 PM  895  synced recovery
+INFO 12/27/2025, 1:55:08 PM  1011  [RenderProcess 1][Log] onBecomeActive
+INFO 12/27/2025, 1:55:08 PM  1011  [RenderProcess 1][Log] File.activeWindow = true
+DEBUG 12/27/2025, 1:55:10 PM  3327  added recovery 1  apolo (5)
+INFO 12/27/2025, 1:55:10 PM  3328  synced recovery
+DEBUG 12/27/2025, 1:55:17 PM  9702  added recovery 1   (0)
+INFO 12/27/2025, 1:55:17 PM  9703  synced recovery
+INFO 12/27/2025, 1:55:21 PM  13717  synced recovery
+INFO 12/27/2025, 1:55:21 PM  13718  ----------------before-quit-----------------
+INFO 12/27/2025, 1:55:21 PM  13718  ------------------will-quit------------------
+INFO 12/27/2025, 1:55:21 PM  13721  -----------------quit------------------
+INFO 12/27/2025, 1:55:21 PM  13721  closeLogging

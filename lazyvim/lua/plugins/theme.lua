@@ -1,0 +1,1 @@
+/home/aaryanbidaye/.config/omarchy/current/theme/neovim.lua

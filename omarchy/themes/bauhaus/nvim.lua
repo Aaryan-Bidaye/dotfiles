@@ -1,0 +1,3 @@
+return {
+	"somerocketeer/bauhaus.nvim",
+}
