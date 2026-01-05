@@ -38,3 +38,6 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# GitHub CLI auth
+gh/hosts.yml
